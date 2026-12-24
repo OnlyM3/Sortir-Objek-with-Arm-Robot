@@ -1,6 +1,5 @@
-# Sortir-Objek-with-Arm-Robot
+# Sortir Objek berdasarkan Perbedaan Bentuk menggunakan Arm Robot yang Terintegrasi FreeRTOS & Model AI FOMO
 Tugas Besar Sistem Tertanam - Kelompok 4
-Sortir Objek berdasarkan Perbedaan Bentuk menggunakan Arm Robot yang Terintegrasi FreeRTOS & Model AI FOMO
 
 Anggota Kelompok:
 - Raffi Maulana (101022400096) jobdesk: electrical & program
