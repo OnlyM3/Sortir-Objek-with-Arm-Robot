@@ -14,3 +14,12 @@ Isi Folder :
 - \code : berisi kode-kode program utama dan library yang dibutuhkan
 - \doc  : berisi Laporan *.docx dan slide presentasi
 - \datasheet : berisi file-file datasheet board, sensor dan aktuator yang dipakai
+
+# Deskripsi
+Robot arm ini akan memisahkan dan memindahkan objek yang berserakan berdasarkan perbedaan bentuk objek tersebut
+
+Robot arm diintegrasikan dengan model AI FOMO sebagai model yang mengklasifikasi dan identifikasi perbedaan bentuk objek, lalu memindahkannya ke wadah yang sesuai dengan bentuk objeknya
+
+Robot ini menggunakan FreeRTOS untuk menunjang task dari sistem robot itu sendiri, sehingga sistem kerja robot dapat berjalan dengan teratur dan stabil
+
+Kami memakai ESP32-S3 Cam + cam OV2640 sebagai mikrokontroller yang memproses program sistem
