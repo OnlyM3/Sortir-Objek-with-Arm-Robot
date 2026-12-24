@@ -11,7 +11,6 @@ Link terkaitr:
 - Link Wokwi:
 
 Isi Folder :
-
-\code : berisi kode-kode program utama dan library yang dibutuhkan
-\doc : berisi Laporan *.docx dan slide presentasi
-\datasheet : berisi file-file datasheet board, sensor dan aktuator yang dipakai
+- \code : berisi kode-kode program utama dan library yang dibutuhkan
+- \doc  : berisi Laporan *.docx dan slide presentasi
+- \datasheet : berisi file-file datasheet board, sensor dan aktuator yang dipakai
